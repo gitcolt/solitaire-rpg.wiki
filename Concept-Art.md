@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/gitcolt/solitaire-rpg/master/wiki_images/card_battle.png)
