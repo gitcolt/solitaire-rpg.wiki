@@ -2,7 +2,7 @@
 
 * Maybe enemies have a red/black tendency percentage; e.g. an enemy who has an 80R/20B tendency will do a red attack to the player 80% of the time and also that any red damage the player deals to them will be reduced by some amount, but that black damage dealt to the enemy will be extra effective. Maybe the players shield has a red/black effectiveness
 
-* win condition: either reduce the enemies HP to 0 or clear the play field of cards
+* win condition: either reduce the enemy's HP to 0 or clear the play field of cards
 
 * player has to make a move before the timer runs out. or else he doesn't get to attack during the attack phase 
 
